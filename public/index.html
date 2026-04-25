@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kotimaan Uutiset | Yle Teksti-TV</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="backdrop"></div>
+    <main class="layout">
+      <header class="hero">
+        <p class="kicker">Yle Teksti-TV</p>
+        <h1>Kotimaan uusimmat otsikot</h1>
+        <p class="lead">Tama on staattinen frontend GitHub Pagesiin. Data luetaan tiedostosta <code>news.json</code>.</p>
+      </header>
+
+      <section class="controls" aria-label="Asetukset">
+        <button id="refreshButton" type="button">Lataa uudelleen</button>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section>
+        <ul id="newsList" class="news-list" aria-label="Kotimaan uutiset"></ul>
+      </section>
+    </main>
+
+    <template id="newsItemTemplate">
+      <li class="news-item">
+        <div class="pill"></div>
+        <article>
+          <h2><a target="_blank" rel="noopener noreferrer"></a></h2>
+          <p class="summary"></p>
+        </article>
+      </li>
+    </template>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
